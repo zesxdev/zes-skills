@@ -1,7 +1,7 @@
 // CDP Browser Skill — Chrome DevTools Protocol browser automation
 // Reuses cdp-helpers.js for WebSocket management
 
-import { withCdpSocket, listTargets, captureScreenshot, evaluateOnPage } from "../cdp-helpers.js";
+import { withCdpSocket, listTargets, captureScreenshot, evaluateOnPage } from "./cdp-helpers.js";
 
 const CDP_HTTP = "http://localhost:9222/json";
 

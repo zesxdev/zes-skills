@@ -6,23 +6,23 @@
 
 | Skill | File | Tools | Description |
 |-------|------|-------|-------------|
-| CDP | `cdp.js` | 10 | Chrome DevTools Protocol — navigate, screenshot, evaluate JS, extract text, click, type, console logs, performance, list tabs, accessibility, clear cache |
-| Filesystem | `filesystem.js` | 4 | Read, write, list, delete files with glob support |
-| REST API | `rest-api.js` | 2 | HTTP GET/POST with JSON parsing |
-| System | `system.js` | 3 | Shell exec, environment info, file stats |
-| Database | `database.js` | 4 | SQLite and PostgreSQL — query, execute, list tables |
-| Email | `email.js` | 3 | SMTP send, IMAP list/search |
-| PDF Generation | `pdf-gen.js` | 3 | HTML→PDF via WeasyPrint or Chrome print |
-| Spreadsheet | `spreadsheet.js` | 3 | CSV read/write, Excel read via node-xlsx |
-| OCR | `ocr.js` | 1 | Image text extraction via Tesseract CLI |
-| Slack | `slack.js` | 2 | Post messages, list channels |
-| SSH | `ssh.js` | 3 | Remote exec, SCP upload/download |
+| CDP | `skills/cdp.js` | 11 | Chrome DevTools Protocol — navigate, screenshot, evaluate JS, extract text, click, type, console logs, performance, list tabs, accessibility, clear cache |
+| Filesystem | `skills/filesystem.js` | 7 | Read, write, list, delete, exists, search (glob), mkdir |
+| REST API | `skills/rest-api.js` | 2 | HTTP GET/POST with JSON parsing |
+| System | `skills/system.js` | 3 | Shell exec, environment info, file stats |
+| Database | `skills/database.js` | 4 | SQLite and PostgreSQL — query, execute, list tables |
+| Email | `skills/email.js` | 3 | SMTP send, IMAP list/search |
+| PDF Generation | `skills/pdf-gen.js` | 3 | HTML→PDF via WeasyPrint or Chrome print |
+| Spreadsheet | `skills/spreadsheet.js` | 3 | CSV read/write, Excel read via node-xlsx |
+| OCR | `skills/ocr.js` | 1 | Image text extraction via Tesseract CLI |
+| Slack | `skills/slack.js` | 2 | Post messages, list channels |
+| SSH | `skills/ssh.js` | 3 | Remote exec, SCP upload/download |
 
 ### Run the server
 
 ```bash
 # Install dependencies
-npm install ws node-fetch 2>/dev/null
+npm install
 
 # Start MCP server (stdio mode)
 node server.js
@@ -33,7 +33,7 @@ Configure in `~/.codex/config.toml`:
 ```toml
 [mcp_servers.zes-power-agent]
 command = "node"
-args = ["~/Zes-System/power-agent/server.js"]
+args = ["/path/to/ZES-Skill/server.js"]
 ```
 
 ## Python Skills

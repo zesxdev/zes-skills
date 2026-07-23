@@ -1,0 +1,17 @@
+{
+  "name": "zes-power-agent",
+  "version": "2.0.0",
+  "description": "ZES Power Agent MCP Skills — CDP, filesystem, REST API, database, email, OCR, PDF, spreadsheet, Slack, SSH, system",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node -c server.js && node -c registry.js && for f in skills/*.js; do node -c \"$f\"; done"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.8.0",
+    "ws": "^8.18.0"
+  },
+  "keywords": ["mcp", "zes", "power-agent", "skills", "browser-automation"],
+  "license": "MIT"
+}
