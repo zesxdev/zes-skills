@@ -67,3 +67,12 @@ python -c "from python.__init__ import SkillRegistry; r = SkillRegistry(); r.dis
 
 **Repository:** https://github.com/ZESCODE/ZES-Skill
 **License:** MIT
+
+## ZES Trinity
+
+`zes-skills` is the ZES skills/MCP collection. Part of the three-agent **ZES
+Trinity** with [`zesxdev/Codex-App-Zes`](https://github.com/zesxdev/Codex-App-Zes)
+(executor), [`zesxdev/Hermes-Agent-Zes`](https://github.com/zesxdev/Hermes-Agent-Zes)
+(orchestrator), and [`zesxdev/Claude-Code-Zes`](https://github.com/zesxdev/Claude-Code-Zes)
+(reasoner/installer). The system home is [`zesxdev/zes`](https://github.com/zesxdev/zes).
+See [`TRINITY.md`](TRINITY.md) / [`zes-trinity.json`](zes-trinity.json).
