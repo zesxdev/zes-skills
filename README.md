@@ -76,3 +76,8 @@ Trinity** with [`zesxdev/Codex-App-Zes`](https://github.com/zesxdev/Codex-App-Ze
 (orchestrator), and [`zesxdev/Claude-Code-Zes`](https://github.com/zesxdev/Claude-Code-Zes)
 (reasoner/installer). The system home is [`zesxdev/zes`](https://github.com/zesxdev/zes).
 See [`TRINITY.md`](TRINITY.md) / [`zes-trinity.json`](zes-trinity.json).
+
+## Private backup
+
+The full config + per-agent restore instructions live in the **private** sibling
+repo [`zes-skills-private`](https://github.com/zesxdev/zes-skills-private) (collaborator-only, secrets excluded).
